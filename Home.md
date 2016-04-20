@@ -15,7 +15,7 @@ Its main purpose is to demonstrate how ROS can be used to facilitate reprogrammi
 
 robot_pick_place is designed to do the following:
   * Demonstrate ROS Industrial capabilities.
-  * Give example of ROS Industrial implementations.
+  * Give example of ROS Industrial implementations with different industrial robots.
   * Facilitate the implementation and development of ROS Industrial solutions.
   * Facilitate the reusability of existing industrial computer vision solutions, adding to them the ROS 
     capabilities needed.
