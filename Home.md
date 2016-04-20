@@ -33,4 +33,8 @@ There are industrial robots for different tasks that differ in amount of joints,
 **What about if a company needs to automate different repetitive tasks, where new tasks could be totally different than the previous ones (different products) and, for this company, it might be more costly effective having different industrial robot configurations.**, then this company is "forced" to buy single branded robots that might fit for all the different configuration requirements, reducing the training time (down time). But, **what if this company can use robots from different brands while spending the same amount of time training them?**. The robot_pick_place architecture takes advantage of the cross robot communication protocols build in ROS to prove how could it be used for different industrial robots while providing an easy to use cross industrial robot pick and place solution.
 
 ##How Does robot_pick_place Accomplish Its Goals?
-The robot_pick_place architecture...
+The robot_pick_place does this by:
+  * Providing ROS services to subscribe the computer vision solution and the industrial robot model.
+  * Using the ROS TF package for communication of the objects to pick and robots joint positions and orientations.
+  * Using ROS MoveIt package to control the industrial robots movements.
+  * Giving several documented examples with different industrial robots.
