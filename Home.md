@@ -38,3 +38,4 @@ The robot_pick_place does this by:
   * Using the ROS TF package for communication of the objects to pick and robots joint positions and orientations.
   * Using ROS MoveIt package to control the industrial robots movements.
   * Giving several documented examples with different industrial robots.
+  * Creating a bridge between ROS industrial packages and the Industrial pick and place day to day challenges.
