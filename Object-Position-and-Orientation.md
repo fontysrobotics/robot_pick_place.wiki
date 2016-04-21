@@ -39,7 +39,7 @@ Note: It is assumed that your computer vision solution is ROS compatible.
 ros::NodeHandle n;
 ros::ServiceClient client = n.serviceClient<robot_pick_place::PublishPickablePose>("publish_pickable_pose");
 ```
-###Requesting the PublishPickablePose Service
+###Requesting the PublishPickablePose Service (c++)
 After your Client has detected the object, you can publish its coordinates position and orientation as shown below:
 ```
 robot_pick_place::PublishPickablePose srv;
