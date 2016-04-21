@@ -1,0 +1,25 @@
+##The PublishPickablePose Service
+It is a service that can be used with any ROS supported programming language. It wraps the ROS implementation of the TF package, facilitating to the users the implementation of it on their costume computer vision solution.
+
+###PublishPickablePose Service Format
+The format used for this service fulfills ROS requirements.
+
+```
+float64 x_position
+float64 y_position
+float64 z_position
+float64 yaw_angle
+float64 row_angle
+float64 pitch_angle
+string tf_link
+---
+bool is_published
+```
+Where:
+  * The **x_position, y_position and z_position** correspond to the position of the detected object in Cartesian geometry (coordinates) and **must be always provided by the user**. 
+  * The yaw_angle, row_angle and pitch_angle correspond to the orientation of the detected object in Cartesian geometry (coordinates), **for simple pick and place tasks the user can provide the yaw_angle only**.
+  * The tf_link correspond to the name of the TF link that will be assigned to the object in the TF three, **if the user has always single objects to pick and place, then it is recommended to not provide the tf_link, it is meant for use cases where there are several objects to be picked**.
+     1. **Note: the tf_link follows the naming convention: "pickable_link00", "pickable_link01",... "pickable_link99"**
+  * The is_published parameter correspond to the Boolean answer returned by the PublishPickablePose service, where it returns true if the object TF is successfully published.
+
+(float64 is the ROS cross programming message representation of double).
