@@ -33,6 +33,7 @@ Note: It is assumed that your computer vision solution is ROS compatible.
 ```
 #include "robot_pick_place/PublishPickablePose.h"
 ```
+  Note: you must have `#include <ros/ros.h>` included in your client and you must have created the robot_pick_place package as described in the wiki page building the robot_pick_place package.
 ###Creating the c++ ROS Service Client.
 ```
 ros::NodeHandle n;
