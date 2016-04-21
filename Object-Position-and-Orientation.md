@@ -22,4 +22,20 @@ Where:
      1. **Note: the tf_link follows the naming convention: "pickable_link00", "pickable_link01",... "pickable_link99"**
   * The is_published parameter correspond to the Boolean answer returned by the PublishPickablePose service, where it returns true if the object TF is successfully published.
 
-(float64 is the ROS cross programming message representation of double).
+Note: **float64** is the ROS cross programming message representation of **double**.
+
+##Using the PublishPickablePose Service in C++.
+Below is the needed lines of code to successfully subscribe your computer vision solution to the PublishPickablePose service.
+From this point your computer vision solution will be called Client.
+Note: It is assumed that your computer vision solution is ROS compatible.
+
+###Adding the PublishPickablePose to the c++ ROS Client.
+```
+#include "robot_pick_place/PublishPickablePose.h"
+```
+###Creating the c++ ROS Service Client.
+```
+ros::NodeHandle n;
+ros::ServiceClient client = n.serviceClient<robot_pick_place::PublishPickablePose>("publish_pickable_pose");
+```
+
