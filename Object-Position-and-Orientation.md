@@ -25,8 +25,8 @@ Where:
 Note: **float64** is the ROS cross programming message representation of **double**.
 
 ##Using the PublishPickablePose Service in C++.
-Below is the needed lines of code to successfully subscribe your computer vision solution to the PublishPickablePose service.
-From this point your computer vision solution will be called Client.
+Below is the needed lines of code to successfully subscribe your computer vision solution (Client) to the PublishPickablePose service.
+
 Note: It is assumed that your computer vision solution is ROS compatible.
 
 ###Adding the PublishPickablePose to the c++ ROS Client.
