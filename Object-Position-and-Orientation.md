@@ -63,3 +63,4 @@ you can run the pickable_pose_publisher_server node in another terminal in this 
 ```
 rosrun robot_pick_place_master pickable_pose_publisher_server
 ```
+**Add the pickable_pose_publisher_server to your launch file (recomended)**
