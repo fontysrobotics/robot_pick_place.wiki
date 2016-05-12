@@ -56,3 +56,10 @@ else{
    ROS_ERROR("Failed to call service publish_pickable_pose");
 }
 ```
+###Note
+The pickable_pose_publisher_server node must be running.
+
+you can run the pickable_pose_publisher_server node in another terminal in this way:
+```
+rosrun robot_pick_place_master pickable_pose_publisher_server
+```
