@@ -8,7 +8,7 @@
 Is a cross manipulator industrial robot architecture build on top of ROS (Robot Operating System) that uses the existing ROS functionalities as MoveIt and TF to perform pick and place tasks.
 
 ###History of robot_pick_place
-robot_pick_place evolved out of the lack of Industries implementing ROS solutions. The Fontys Mechatronics and Robotics department is developing Industrial ROS solutions that developed an specific tasks, those solutions were not close to the real tasks that manipulators industrial robots perform in a production line. Since 2016 The Fontys Mechatronics and Robotics department is engaged in the development of robot_pick_place that will demonstrate the capabilities of ROS in an Industrial environment. 
+robot_pick_place evolved out of the lack of Industries implementing ROS solutions. The Fontys Mechatronics and Robotics department is developing Industrial ROS solutions that perform a specific tasks, those solutions were not close to the real tasks that manipulators industrial robots perform in a production line. Since 2016 The Fontys Mechatronics and Robotics department is engaged in the development of robot_pick_place that will demonstrate the capabilities of ROS in an Industrial environment. 
 
 ##What Is robot_pick_place For?
 Its main purpose is to demonstrate how ROS can be used to facilitate reprogramming and reusability of any manipulator industrial robot that is ROS compatible in an Industrial environment.
