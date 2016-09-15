@@ -16,7 +16,7 @@ string tf_link
 bool is_published
 ```
 Where:
-  * The **x_position, y_position and z_position** correspond to the position of the detected object in Cartesian geometry (coordinates) and **must be always provided by the user**. 
+  * The **x_position, y_position** and **z_position** correspond to the position of the detected object in Cartesian geometry (coordinates) and **must be always provided by the user**. 
   * The **yaw_angle, roll_angle and pitch_angle** correspond to the **orientation in radians** of the detected object in Cartesian geometry (coordinates), **for simple pick and place tasks on top of a flat and horizontal surface the user can provide the yaw_angle only**.
   * The tf_link correspond to the name of the TF link that will be assigned to the object in the TF three, **if the user has always single objects to pick and place, then it is recommended to not provide the tf_link, it is meant for use cases where there are several objects to be picked**.
      1. **Note:** the **tf_link** follows the naming convention: "pickable_link00", "pickable_link01",... "pickable_link99", be aware that the " " (cotes) are not part of the tf_link name, they are provided in this example just to indicate that the tf_link is a string.
