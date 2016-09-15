@@ -1,5 +1,5 @@
 ##The PublishPickablePose Service
-It is a [service](http://wiki.ros.org/Services) that can be used with any ROS supported programming language. It wraps the ROS implementation of the TF package, facilitating to the users the implementation of it with their own computer vision solution.
+It is a [service](http://wiki.ros.org/Services) that can be used with any ROS supported programming language. It wraps the ROS implementation of the [TF package](http://wiki.ros.org/tf), facilitating to the users the implementation of it with their own computer vision solution.
 
 ###PublishPickablePose Service Format
 The format used for this service fulfills ROS requirements.
