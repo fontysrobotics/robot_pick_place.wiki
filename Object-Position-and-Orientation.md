@@ -20,14 +20,14 @@ Where:
   * The **yaw_angle**, **roll_angle** and **pitch_angle** correspond to the **orientation in radians** of the detected object in Cartesian geometry (coordinates), **for simple pick and place tasks on top of a flat and horizontal surface the user can provide the yaw_angle only**.
   * The tf_link correspond to the name of the TF link that will be assigned to the object in the TF three, **if the user has always single objects to pick and place, then, it is recommended to not provide the tf_link, it is meant for use cases where there are several objects to be picked in an specific priority order**.
      1. **Note:** the **tf_link** follows the naming convention: "pickable_link00", "pickable_link01",... "pickable_link99", be aware that the " " (cotes) are not part of the tf_link name, they are provided in this example just to indicate that the tf_link is a [string](http://www.cplusplus.com/reference/string/string/) (for most programming languages, string follows the same convention of test between cotes).
-  * The is_published parameter correspond to the Boolean answer returned by the PublishPickablePose service, where it returns true if the object TF is successfully published.
+  * The is_published parameter correspond to the Boolean answer returned by the PublishPickablePose service, where it returns true if the TF information of the detected object is successfully published.
 
 Note: **float64** is the ROS cross programming message representation of **double**.
 
 ##Using the PublishPickablePose Service in C++.
 Below is the needed lines of code to successfully subscribe your computer vision solution (Client) to the PublishPickablePose service.
 
-Note: It is assumed that your computer vision solution is ROS compatible.
+Note: It is assumed that your computer vision solution is [ROS compatible](http://wiki.ros.org/ROS/Introduction)(the client solution (node) must be connected to the ROS master).
 
 ###Adding the PublishPickablePose to the c++ ROS Client.
 ```
