@@ -7,5 +7,5 @@
    + [PublishPickablePose Service Format](https://github.com/fontysrobotics/robot_pick_place/wiki/Sending-the-object-position-and-orientation#publishpickablepose-service-format)
  - [Using the PublishPickablePose Service in C++](https://github.com/fontysrobotics/robot_pick_place/wiki/Sending-the-object-position-and-orientation#using-the-publishpickablepose-service-in-c)
    + [Adding the PublishPickablePose to the c++ ROS Client](https://github.com/fontysrobotics/robot_pick_place/wiki/Sending-the-object-position-and-orientation#adding-the-publishpickablepose-to-the-c-ros-client)
-   + [Creating the c++ ROS Service Client](https://github.com/fontysrobotics/robot_pick_place/wiki/Sending-the-object-position-and-orientation#creating-the-c-ros-service-client)
-   + [Requesting the PublishPickablePose Service (c++)](https://github.com/fontysrobotics/robot_pick_place/wiki/Sending-the-object-position-and-orientation#requesting-the-publishpickablepose-service-c)
+    + [Creating the c++ ROS Service Client](https://github.com/fontysrobotics/robot_pick_place/wiki/Sending-the-object-position-and-orientation#creating-the-c-ros-service-client)
+    + [Requesting the PublishPickablePose Service (c++)](https://github.com/fontysrobotics/robot_pick_place/wiki/Sending-the-object-position-and-orientation#requesting-the-publishpickablepose-service-c)
