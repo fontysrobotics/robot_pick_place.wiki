@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/fontysrobotics/robot_pick_place/wiki)
 * [Building the robot_pick_place package](https://github.com/fontysrobotics/robot_pick_place/wiki/Building-the-robot_pick_place-package)
  - [What does Building a package means in ROS?](https://github.com/fontysrobotics/robot_pick_place/wiki/Building-the-robot_pick_place-package#what-does-building-a-package-means-in-ros)
  - [Building the RPC package](https://github.com/fontysrobotics/robot_pick_place/wiki/Building-the-robot_pick_place-package#building-the-robot_pick_place-package)
