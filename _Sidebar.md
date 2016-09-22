@@ -1,4 +1,8 @@
 * [Home](https://github.com/fontysrobotics/robot_pick_place/wiki)
+  - [What Is robot_pick_place?](https://github.com/fontysrobotics/robot_pick_place/wiki#what-is-robot_pick_place)
+  - [What Is robot_pick_place For?](https://github.com/fontysrobotics/robot_pick_place/wiki#what-is-robot_pick_place-for)
+  - [What Problem Does robot_pick_place Solve?](https://github.com/fontysrobotics/robot_pick_place/wiki#what-problem-does-robot_pick_place-solve)
+  - [How Does robot_pick_place Accomplish Its Goals?](https://github.com/fontysrobotics/robot_pick_place/wiki#how-does-robot_pick_place-accomplish-its-goals)
 * [Building the robot_pick_place package](https://github.com/fontysrobotics/robot_pick_place/wiki/Building-the-robot_pick_place-package)
  - [What does Building a package means in ROS?](https://github.com/fontysrobotics/robot_pick_place/wiki/Building-the-robot_pick_place-package#what-does-building-a-package-means-in-ros)
  - [Building the RPC package](https://github.com/fontysrobotics/robot_pick_place/wiki/Building-the-robot_pick_place-package#building-the-robot_pick_place-package)
